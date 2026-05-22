@@ -99,8 +99,7 @@ class TextCaptcha(BaseCaptcha):
         Notes:
             Check class docstirng for more info
         """
-        self.create_task_payload["task"].update({"comment": textcaptcha})
-        return self._processing_response(**kwargs)
+        pass
 
     async def aio_captcha_handler(self, textcaptcha: str) -> dict:
         """
@@ -115,5 +114,4 @@ class TextCaptcha(BaseCaptcha):
         Notes:
             Check class docstirng for more info
         """
-        self.create_task_payload["task"].update({"comment": textcaptcha})
-        return await self._aio_processing_response()
+        pass

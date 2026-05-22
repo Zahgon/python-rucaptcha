@@ -7,17 +7,11 @@ class MyEnum(Enum):
     Base class for work with updated Enums
     """
 
-    @classmethod
-    def list(cls) -> List[Enum]:
-        return list(map(lambda c: c, cls))
 
     @classmethod
     def list_values(cls) -> List[str]:
         return list(map(lambda c: c.value, cls))
 
-    @classmethod
-    def list_names(cls) -> List[str]:
-        return list(map(lambda c: c.name, cls))
 
 
 class ServiceEnm(str, MyEnum):

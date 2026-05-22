@@ -198,17 +198,7 @@ class ImageCaptcha(BaseCaptcha):
         Notes:
             Check class docstirng for more info
         """
-        self._body_file_processing(
-            save_format=self.save_format,
-            file_path=self.img_path,
-            captcha_link=captcha_link,
-            captcha_file=captcha_file,
-            captcha_base64=captcha_base64,
-            **kwargs,
-        )
-        if not self.result.errorId:
-            return self._processing_response(**kwargs)
-        return self.result.to_dict()
+        pass
 
     async def aio_captcha_handler(
         self,
@@ -232,17 +222,7 @@ class ImageCaptcha(BaseCaptcha):
         Notes:
             Check class docstirng for more info
         """
-        await self._aio_body_file_processing(
-            save_format=self.save_format,
-            file_path=self.img_path,
-            captcha_link=captcha_link,
-            captcha_file=captcha_file,
-            captcha_base64=captcha_base64,
-            **kwargs,
-        )
-        if not self.result.errorId:
-            return await self._aio_processing_response()
-        return self.result.to_dict()
+        pass
 
     def __del__(self):
         if self.save_format == SaveFormatsEnm.CONST.value and self.img_clearing:

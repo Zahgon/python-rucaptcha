@@ -95,8 +95,7 @@ class HCaptcha(BaseCaptcha):
         Notes:
             Check class docstirng for more info
         """
-
-        return self._processing_response(**kwargs)
+        pass
 
     async def aio_captcha_handler(self) -> dict:
         """
@@ -108,4 +107,4 @@ class HCaptcha(BaseCaptcha):
         Notes:
             Check class docstirng for more info
         """
-        return await self._aio_processing_response()
+        pass

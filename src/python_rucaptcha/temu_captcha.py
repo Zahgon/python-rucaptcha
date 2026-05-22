@@ -95,19 +95,7 @@ class TemuCaptcha(BaseCaptcha):
             dict[str, Any]: Full JSON response from the 2Captcha/RuCaptcha API,
                 including errorId, taskId, status, solution, cost, times, etc.
         """
-        self.create_task_payload["task"].update({"parts": parts})
-        self._body_file_processing(
-            save_format=self.save_format,
-            file_path=self.img_path,
-            captcha_link=captcha_link,
-            captcha_file=captcha_file,
-            captcha_base64=captcha_base64,
-            image_key="image",
-            **kwargs,
-        )
-        if not self.result.errorId:
-            return self._processing_response(**kwargs)
-        return self.result.to_dict()
+        pass
 
     async def aio_captcha_handler(
         self,
@@ -130,19 +118,7 @@ class TemuCaptcha(BaseCaptcha):
         Returns:
             dict[str, Any]: API response containing task status and solution.
         """
-        self.create_task_payload["task"].update({"parts": parts})
-        await self._aio_body_file_processing(
-            save_format=self.save_format,
-            file_path=self.img_path,
-            captcha_link=captcha_link,
-            captcha_file=captcha_file,
-            captcha_base64=captcha_base64,
-            image_key="image",
-            **kwargs,
-        )
-        if not self.result.errorId:
-            return await self._aio_processing_response()
-        return self.result.to_dict()
+        pass
 
     def __del__(self):
         """

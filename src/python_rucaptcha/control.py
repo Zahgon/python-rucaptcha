@@ -82,12 +82,7 @@ class Control(BaseCaptcha):
         Notes:
             https://2captcha.com/api-docs/report-correct
         """
-        self.get_task_payload.taskId = id
-        return get_sync_result(
-            get_payload=self.get_task_payload,
-            sleep_time=self.params.sleep_time,
-            url_response=f"https://api.{self.params.service_type}.com/reportCorrect",
-        )
+        pass
 
     async def aio_reportCorrect(self, id: int) -> dict:
         """
@@ -102,12 +97,7 @@ class Control(BaseCaptcha):
         Notes:
             https://2captcha.com/api-docs/report-correct
         """
-        self.get_task_payload.taskId = id
-        return await get_async_result(
-            get_payload=self.get_task_payload,
-            sleep_time=self.params.sleep_time,
-            url_response=f"https://api.{self.params.service_type}.com/reportCorrect",
-        )
+        pass
 
     def reportIncorrect(self, id: int) -> dict:
         """
@@ -122,12 +112,7 @@ class Control(BaseCaptcha):
         Notes:
             https://2captcha.com/api-docs/report-incorrect
         """
-        self.get_task_payload.taskId = id
-        return get_sync_result(
-            get_payload=self.get_task_payload,
-            sleep_time=self.params.sleep_time,
-            url_response=f"https://api.{self.params.service_type}.com/reportIncorrect",
-        )
+        pass
 
     async def aio_reportIncorrect(self, id: int) -> dict:
         """
@@ -142,12 +127,7 @@ class Control(BaseCaptcha):
         Notes:
             https://2captcha.com/api-docs/report-incorrect
         """
-        self.get_task_payload.taskId = id
-        return await get_async_result(
-            get_payload=self.get_task_payload,
-            sleep_time=self.params.sleep_time,
-            url_response=f"https://api.{self.params.service_type}.com/reportIncorrect",
-        )
+        pass
 
     def getBalance(self) -> dict:
         """
@@ -159,11 +139,7 @@ class Control(BaseCaptcha):
         Notes:
             Check class docstirng for more info
         """
-        return get_sync_result(
-            get_payload=self.get_task_payload,
-            sleep_time=self.params.sleep_time,
-            url_response=f"https://api.{self.params.service_type}.com/getBalance",
-        )
+        pass
 
     async def aio_getBalance(self) -> dict:
         """
@@ -175,8 +151,4 @@ class Control(BaseCaptcha):
         Notes:
             Check class docstirng for more info
         """
-        return get_sync_result(
-            get_payload=self.get_task_payload,
-            sleep_time=self.params.sleep_time,
-            url_response=f"https://api.{self.params.service_type}.com/getBalance",
-        )
+        pass
